@@ -1,4 +1,4 @@
-# learn-rust
+# study-rust
 
 Repo học Rust.
 
